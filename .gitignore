@@ -1,0 +1,27 @@
+# secrets and keys
+*.pem
+*.key
+*.token
+id_rsa*
+id_ed25519*
+.env
+.env.*
+
+# python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# editors and operating system
+.DS_Store
+.vscode/
+.idea/
+
+# local scratch
+work/
+tmp/
+*.log

@@ -1,0 +1,31 @@
+{
+  "package_id": "deepcas12i_activity_compositional_r1",
+  "component_order": [
+    "GRU",
+    "Attention_CNN1D",
+    "GRU_Attention",
+    "GRU_CNN1D",
+    "CNN1D_Attention"
+  ],
+  "weights": [
+    0.23691445922596382,
+    0.1840952579848957,
+    0.22888049951248274,
+    0.1631835548445315,
+    0.18692622843212625
+  ],
+  "weight_constraints": "nonnegative and sum to 1",
+  "weight_source": "frozen global deployment fit",
+  "output_order": [
+    "DEL",
+    "INS",
+    "COMPLEX",
+    "RESIDUAL"
+  ],
+  "scalar_report": "predicted_efficiency = DEL + INS + COMPLEX",
+  "residual_identity": "RESIDUAL = 1 - predicted_efficiency",
+  "source_freeze_run_id": "run_20260914T104621Z_7c4147ee",
+  "source_freeze_outputs_digest": "e858a79a222731a7825d848700ec3d417c7710565447df6a345c1bc985dfc2a9",
+  "source_campaign_run_id": "run_20260914T105328Z_a141d4d5",
+  "source_campaign_outputs_digest": "ea38cefd21cd4120b3eb18ce8b92fb33da38affe3ca246b266a0e517fa7ac96d"
+}

@@ -1,0 +1,42 @@
+{
+  "field": "Sequence2",
+  "length_nt": 34,
+  "layout": {
+    "upstream_nt": 5,
+    "pam_nt": 3,
+    "spacer_nt": 20,
+    "downstream_nt": 6
+  },
+  "regions_0indexed_half_open": {
+    "upstream": {
+      "start": 0,
+      "end": 5
+    },
+    "pam": {
+      "start": 5,
+      "end": 8
+    },
+    "spacer": {
+      "start": 8,
+      "end": 28
+    },
+    "downstream": {
+      "start": 28,
+      "end": 34
+    }
+  },
+  "spacer_equals_sequence2_slice": "Sequence2[8:28]",
+  "barcode_in_sequence2": false,
+  "barcode_role": "independent library identifier used for demultiplexing; not a model input and not a region of Sequence2",
+  "admissible_region_ablations": [
+    "upstream",
+    "pam",
+    "spacer",
+    "downstream",
+    "biophysical_features"
+  ],
+  "inadmissible_region_ablations": [
+    "barcode_vs_target"
+  ],
+  "statement": "Sequence2 is the 34-nt target context: 5-nt upstream + 3-nt PAM + 20-nt spacer + 6-nt downstream. The random barcode is a separate library identifier and is not part of Sequence2. Spacer equals Sequence2[8:28]."
+}

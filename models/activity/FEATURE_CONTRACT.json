@@ -1,0 +1,60 @@
+{
+  "package_id": "deepcas12i_activity_compositional_r1",
+  "sequence_column": "Sequence2",
+  "sequence_length": 34,
+  "token_map": {
+    "A": 1,
+    "C": 2,
+    "G": 3,
+    "T": 4,
+    "N": 0
+  },
+  "biophysical_features": [
+    "crrna_mfe",
+    "crrna_spacer_paired_frac",
+    "crrna_seed_paired_frac",
+    "crrna_distal_paired_frac",
+    "crrna_spacer_max_unpaired_run",
+    "crrna_spacer_max_paired_run",
+    "crrna_dna_hairpin_dG",
+    "crrna_dna_hairpin_found",
+    "crrna_dna_homodimer_dG",
+    "crrna_dna_homodimer_found",
+    "crrna_seq2_heterodimer_dG",
+    "crrna_seq2_heterodimer_found",
+    "spacer_hairpin_dG",
+    "spacer_hairpin_found",
+    "spacer_homodimer_dG",
+    "spacer_homodimer_found",
+    "seq2_hairpin_dG",
+    "seq2_hairpin_found",
+    "seq2_homodimer_dG",
+    "seq2_homodimer_found"
+  ],
+  "continuous_features": [
+    "crrna_mfe",
+    "crrna_spacer_paired_frac",
+    "crrna_seed_paired_frac",
+    "crrna_distal_paired_frac",
+    "crrna_spacer_max_unpaired_run",
+    "crrna_spacer_max_paired_run",
+    "crrna_dna_hairpin_dG",
+    "crrna_dna_homodimer_dG",
+    "crrna_seq2_heterodimer_dG",
+    "spacer_hairpin_dG",
+    "spacer_homodimer_dG",
+    "seq2_hairpin_dG",
+    "seq2_homodimer_dG"
+  ],
+  "binary_features": [
+    "crrna_dna_hairpin_found",
+    "crrna_dna_homodimer_found",
+    "crrna_seq2_heterodimer_found",
+    "spacer_hairpin_found",
+    "spacer_homodimer_found",
+    "seq2_hairpin_found",
+    "seq2_homodimer_found"
+  ],
+  "source_feature_snapshot_run_id": "run_20260909T023022Z_c55bdfe3",
+  "source_feature_snapshot_outputs_digest": "5552de20fb0f6fe57200c1914136043ceef7056652fcc0f619a25dc40b7a14c4"
+}

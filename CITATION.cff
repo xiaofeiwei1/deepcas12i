@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use DeepCas12i models, code, or processed datasets, please cite the software release and companion article."
+title: "DeepCas12i: High-throughput profiling and predictive modeling of CRISPR-Cas12i editing efficiency and DNA repair outcomes"
+type: software
+version: "1.0.0"
+doi: "10.5281/zenodo.25225771"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/xiaofeiwei1/deepcas12i"
+url: "https://guide.deepcas12i.org"
+authors:
+  - given-names: Xiaofei
+    family-names: Wei
+    affiliation: "Southern University of Science and Technology"
+  - given-names: Qitong
+    family-names: Chen
+    affiliation: "Southern University of Science and Technology"
+  - given-names: Hanlin
+    family-names: Gou
+    affiliation: "Southern University of Science and Technology"
+  - given-names: Jiguang
+    family-names: Li
+    affiliation: "Shandong BellaGen Biotechnology Co., Ltd."
+  - given-names: Meili
+    family-names: Zhou
+    affiliation: "Shandong BellaGen Biotechnology Co., Ltd."
+  - given-names: Yafeng
+    family-names: Liang
+    affiliation: "Southern University of Science and Technology; Higentec Co., Ltd."
+  - given-names: Pengpeng
+    family-names: Liu
+    affiliation: "Southern University of Science and Technology"
+  - given-names: Jian-Kang
+    family-names: Zhu
+    affiliation: "Southern University of Science and Technology; Macau University of Science and Technology"
+preferred-citation:
+  type: article
+  title: "High-throughput profiling and predictive modeling of CRISPR-Cas12i editing efficiency and DNA repair outcomes"
+  journal: "Nucleic Acids Research"
+  year: 2026
+  authors:
+    - given-names: Xiaofei
+      family-names: Wei
+    - given-names: Qitong
+      family-names: Chen
+    - given-names: Hanlin
+      family-names: Gou
+    - given-names: Jiguang
+      family-names: Li
+    - given-names: Meili
+      family-names: Zhou
+    - given-names: Yafeng
+      family-names: Liang
+    - given-names: Pengpeng
+      family-names: Liu
+    - given-names: Jian-Kang
+      family-names: Zhu
